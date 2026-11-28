@@ -1,0 +1,8 @@
+import os
+
+MODEL_SIZE = os.getenv("VOICENORD_MODEL", "small")
+DEVICE = os.getenv("VOICENORD_DEVICE", "auto")
+COMPUTE_TYPE = os.getenv("VOICENORD_COMPUTE", "int8")
+MAX_UPLOAD_BYTES = int(os.getenv("VOICENORD_MAX_UPLOAD_MB", "25")) * 1024 * 1024
+PRELOAD = os.getenv("VOICENORD_PRELOAD", "1") == "1"
+MAX_DICTIONARY_ENTRIES = 200
